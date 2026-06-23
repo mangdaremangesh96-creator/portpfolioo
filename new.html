@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
+    <link rel="stylesheet" href="new.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header style="position: sticky; top: 0; background-color:#f3adad; z-index: 1000;" >
+        <div class="logo">
+            <span>My</span> Portfolio
+        </div>
+
+        <nav>
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-text">
+            <h2>Hi, I'm</h2>
+            <h1>Mangesh Mangdare</h1>
+            <h3>Web Developer Intern</h3>
+            <p>
+                building 	a new site             </p>
+            <button>View Projects</button>
+        </div>
+
+        <div class="hero-image">
+            <img src="C:\Users\Admin\Pictures\Camera Roll\WIN_20260618_12_16_12_Pro.jpg">
+        </div>
+    </section>
+
+    <!-- About -->
+    <section class="about">
+
+    <div class="left">
+        <h2>👤 About Me</h2>
+        <div class="line"></div>
+
+        <p>
+            I'm a passionate web developer with a strong focus on
+            front-end development. I love turning ideas into reality
+            using HTML, CSS, JavaScript and modern frameworks.
+        </p>
+    </div>
+
+    <div class="right">
+        <p>📅 Age: 20</p>
+        <p>🎓 Education: BCA</p>
+        <p>📍 Location: Chh. Sambhaji Nagar</p>
+        <p>✉️ Email: mangdaremangesh96@gmail.con</p>
+    </div>
+
+</section>
+<section class="skills">
+
+    <h2>My Skills</h2>
+    <div class="line"></div>
+
+    <div class="skill-box">
+        <img src="C:\Anand hall\internship\WhatsApp Image 2026-06-18 at 11.59.20 AM.jpeg">
+        <h3>HTML</h3>
+    </div>
+
+    <div class="skill-box">
+        <img src="C:\Anand hall\internship\WhatsApp Image 2026-06-18 at 11.59.20 AM.jpeg 2.jpeg">
+        <h3>CSS</h3>
+    </div>
+
+    <div class="skill-box">
+        <img src="C:\Anand hall\internship\WhatsApp Image 2026-06-18 at 11.59.20 AM.jpeg 3.jpeg">
+        <h3>JavaScript</h3>
+    </div>
+
+    <div class="skill-box">
+        <img src="C:\Anand hall\internship\WhatsApp Image 2026-06-18 at 11.59.20 AM.jpeg 4.jpeg">
+        <h3>Bootstrap</h3>
+    </div>
+
+    <div class="skill-box">
+        <img src="C:\Anand hall\internship\WhatsApp Image 2026-06-18 at 11.59.20 AM.jpeg 5.jpeg">
+        <h3>React</h3>
+    </div>
+
+</section>
+
+
+    <!-- Projects -->
+    <section id="projects" class="projects">
+        <h2>My Projects</h2>
+        <hr>
+
+        <div class="project-card">
+            <img src="C:\Anand hall\images.jpeg	">
+            <h3>Landing Page</h3>
+            <p>some Basic idea </p>
+            <a href="#">View Project</a>
+        </div>
+
+        <div class="project-card">
+            <img src="C:\Anand hall\images (1).jpeg">
+            <h3>To-Do List</h3>
+            <p>do some work Buddy</p>
+            <a href="#">View Project</a>
+        </div>
+
+        <div class="project-card">
+            <img src="C:\Anand hall\internship\NewYorker_WeatherApp_sketch.webp">
+            <h3>Weather App</h3>
+            <p>see how whether looks like.</p>
+            <a href="#">View Project</a>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="contact">
+        <h2>Contact Me</h2>
+        <hr>
+
+        <form>
+            <div class="left">
+                <input type="text" placeholder="Your Name">
+                <input type="email" placeholder="Your Email">
+                <input type="text" placeholder="Subject">
+            </div>
+
+            <div class="right">
+                <textarea placeholder="Message"></textarea>
+            </div>
+        </form>
+
+        <button class="send-btn">Send Message</button>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 Mangesh Mangdare. 50% rights reserved.</p>
+    </footer>
+<!-- Contact -->
+<section id="contact" class="contact">
+    <h2>Contact Me</h2>
+    <hr>
+
+    <form id="contactForm">
+        <div class="left">
+            <input type="text" placeholder="Your Name" required>
+            <input type="email" placeholder="Your Email" required>
+            <input type="text" placeholder="Subject" required>
+        </div>
+
+        <div class="right">
+            <textarea placeholder="Message" required></textarea>
+        </div>
+
+        <button type="submit" class="send-btn">Send Message</button>
+    </form>
+</section>
+
+<!-- Popup Message -->
+<div id="popup" class="popup">
+    ✅ Thank You! Your message has been submitted successfully.
+</div>
+
+<!-- JavaScript -->
+<script>
+document.getElementById("contactForm").addEventListener("submit", function(event) {
+    event.preventDefault();
+
+    let popup = document.getElementById("popup");
+
+    popup.style.display = "block";
+
+    setTimeout(function() {
+        popup.style.display = "none";
+    }, 3000);
+
+    this.reset();
+});
+</script>
+
+</body>
+</html>
